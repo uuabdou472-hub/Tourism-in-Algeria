@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ar" dir="rtl" translate="no">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="google" content="notranslate" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Algeria | الجزائر</title>
+    <link
+      rel="icon"
+      href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⛺</text></svg>"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lalezar&family=Tajawal:wght@400;500;700&family=Noto+Sans+Tifinagh&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="fh.css" />
+  </head>
+  <body>
+    <div class="progress" id="bar"></div>
+    <svg width="0" height="0" style="position: absolute">
+      <!--خيمة-->
+      <symbol id="tent" viewBox="-14 0 268 100">
+        <path
+          d="M12 54 L-8 94 M228 54 L248 94"
+          stroke="#24101c"
+          stroke-width="1.5"
+          fill="none"
+        />
+        <path
+          d="M-12 96 L-4 96 L-8 90Z M244 96 L252 96 L248 90Z"
+          fill="#24101c"
+        />
+        <path
+          d="M8 56 Q54 46 78 12 Q120 26 162 12 Q186 46 232 56 Z"
+          fill="#3a2218"
+        />
+        <rect x="14" y="54" width="212" height="38" fill="#2d1a12" />
+        <g fill="#e9dcc0">
+          <rect x="14" y="64" width="212" height="3" />
+          <rect x="14" y="75" width="212" height="3" />
+          <rect x="14" y="86" width="212" height="3" />
+        </g>
+        <rect
+          x="32"
+          y="54"
+          width="62"
+          height="38"
+          style="fill: var(--door, #12080a)"
+        />
+        <path d="M32 54 L48 54 L34 92 L28 92Z" fill="#b5472f" />
+        <circle cx="78" cy="11" r="3" fill="#c9a46a" />
+        <circle cx="162" cy="11" r="3" fill="#c9a46a" />
+      </symbol>
+    </svg>
+    <header class="navbar">
+      <a href="#home" class="logo" data-ar="الجزائر" data-en="Algeria"
+        >الجزائر</a
+      >
+      <nav>
+        <a href="#places" data-ar="الجواز" data-en="Passport">الجواز</a>
+        <button id="lang" class="mode">EN</button>
+        <button id="mode" class="mode">الليل</button>
+      </nav>
+    </header>
+    <section class="hero" id="home">
+      <div class="sun" id="sun"></div>
+      <div class="hero-text">
+        <div class="hello" id="hello">مرحبا</div>
+        <h1 data-ar="الجزائر" data-en="Algeria">الجزائر</h1>
+        <p
+          data-ar="من شواطئ المتوسط إلى نجوم الهقار. اجمع أختام 12 ولاية في جواز رحلتك."
+          data-en="From the Mediterranean shores to the stars of Hoggar. Collect the stamps of 12 wilayas."
+        >
+          من شواطئ المتوسط إلى نجوم الهقار. اجمع أختام 12 ولاية في جواز رحلتك.
+        </p>
+        <a
+          href="#places"
+          class="btn"
+          data-ar="افتح الجواز"
+          data-en="Open the passport"
+          >افتح الجواز</a
+        >
+      </div>
+
+      <div class="tents">
+        <svg class="big"><use href="#tent" /></svg>
+        <svg class="small"><use href="#tent" /></svg>
+      </div>
+
+      <svg class="dunes" viewBox="0 0 1440 320" preserveAspectRatio="none">
+        <path
+          class="d1"
+          fill="#c9782f"
+          d="M0 160 Q300 40 620 140 T1440 110 V320 H0Z"
+        />
+        <path
+          class="d2"
+          fill="#8f4a22"
+          d="M0 220 Q380 110 760 210 T1440 190 V320 H0Z"
+        />
+        <path fill="#0e4a55" d="M0 290 Q420 220 820 280 T1440 270 V320 H0Z" />
+      </svg>
+    </section>
+
+    <!--الولايات-->
+    <section class="section" id="places">
+      <h2 data-ar="جواز الرحلة" data-en="Travel Passport">جواز الرحلة</h2>
+      <p class="lead">
+        <span data-ar="اختر وجهتك." data-en="Choose your destination."
+          >اختر وجهتك.</span
+        >
+        <b id="count">0</b> / <b id="total">12</b>
+      </p>
+      <div class="filters">
+        <button
+          class="filter active"
+          data-type="all"
+          data-ar="الكل"
+          data-en="All"
+        >
+          الكل
+        </button>
+        <button
+          class="filter"
+          data-type="coast"
+          data-ar="الساحل"
+          data-en="Coast"
+        >
+          الساحل
+        </button>
+        <button
+          class="filter"
+          data-type="desert"
+          data-ar="الصحراء"
+          data-en="Desert"
+        >
+          الصحراء
+        </button>
+        <button
+          class="filter"
+          data-type="mountain"
+          data-ar="الجبال"
+          data-en="Mountains"
+        >
+          الجبال
+        </button>
+        <button
+          class="filter"
+          data-type="history"
+          data-ar="التاريخ"
+          data-en="History"
+        >
+          التاريخ
+        </button>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+    <div class="modal" id="modal">
+      <div class="modal-box">
+        <button class="close" id="close" aria-label="Close">×</button>
+        <h3 id="m-title"></h3>
+        <p id="m-text"></p>
+        <p class="info"><b id="l-season"></b> <span id="m-season"></span></p>
+        <p class="info"><b id="l-food"></b> <span id="m-food"></span></p>
+        <button class="btn" id="m-stamp"></button>
+      </div>
+    </div>
+    <footer>
+      <span data-ar="مشروع دراسي · الجزائر" data-en="A school project · Algeria"
+        >مشروع دراسي · الجزائر</span
+      >
+      <small
+        data-ar="الصور من: اكتب هنا مصادر صورك"
+        data-en="Photos from: add your sources here"
+        >الصور من: اكتب هنا مصادر صورك</small
+      >
+    </footer>
+    <script src="fh.js"></script>
+  </body>
+</html>
